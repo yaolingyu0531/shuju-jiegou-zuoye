@@ -1,0 +1,13 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+a.out
+music_player
+music_player.exe
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*~
